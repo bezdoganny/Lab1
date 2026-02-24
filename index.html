@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторна робота 1</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <script src="script.js"></script>
+    <header>
+    <h1>Лабораторна робота 1</h1>
+    <nav>
+    <a href="#html1">HTML 1</a>
+    <a href="#html2">HTML 2</a>
+    <a href="#html3">HTML 3</a>
+    <a href="#html4">HTML 4</a>
+    <a href="#html5">HTML 5</a>
+
+    <a href="#css6">CSS 6</a>
+    <a href="#css7">CSS 7</a>
+    <a href="#css8">CSS 8</a>
+    <a href="#css9">CSS 9</a>
+    <a href="#css10">CSS 10</a>
+
+    <a href="#js11">JS 11</a>
+    <a href="#js12">JS 12</a>
+
+    <section id="html1">
+    <h2>1. Теги тексту</h2></section>
+    <p>
+    Теги заголовків (h1–h6) використовуються для структурування тексту.
+    Тег p створює абзац, strong робить текст жирним, em — курсивним,
+    а br додає перенесення рядка. </p>
+    <pre><code>
+    <h1>Головний заголовок</h1>
+    <h2>Підзаголовок</h2>
+    <p>Це <strong>жирний</strong> та <em>курсивний</em> текст.<br>
+    Новий рядок після br.</p></code></pre>
+   
+        <section id="html2">
+        <h2>2. Списки</h2>
+
+        <p>
+        Списки використовуються для структурування інформації.
+        Тег ul створює маркований список, ol — нумерований,
+        а li — окремий елемент списку.
+        </p>
+
+        <pre><code>
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+    </ul>
+    <ol>
+        <li>Крок 1</li>
+        <li>Крок 2</li>
+    </ol>
+        </code></pre>
+        <div>
+            <h3>Приклад результату:</h3>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+            </ul>
+            <ol>
+                <li>Крок 1</li>
+                <li>Крок 2</li>
+            </ol>
+        </div>
+    </section>
+
+   <section id="html3">
+    <h2>3. Посилання та зображення</h2>
+
+    <p>
+    Тег a створює гіперпосилання. Атрибут target="_blank"
+    відкриває сторінку в новій вкладці.
+    Тег img вставляє зображення, а атрибут alt
+    описує його для доступності.
+    </p>
+
+    <pre><code>
+<a href="https://google.com" target="_blank">
+    Перейти на Google
+</a>
+
+<img src="image.jpg" alt="Опис зображення">
+    </code></pre>
+
+    <div>
+        <h3>Приклад результату:</h3>
+
+        <a href="https://google.com" target="_blank">
+            Перейти на Google
+        </a>
+        <br><br>
+
+        <img src="photo.png"
+             alt="Приклад зображення">
+    </div>
+</section>
+
+
+ <section id="html4">
+    <h2>4. Таблиці</h2>
+
+    <p>
+    Таблиця створюється за допомогою тегу table.
+    tr — це рядок таблиці,
+    th — заголовкова комірка,
+    td — звичайна комірка.
+    </p>
+
+    <pre><code>
+<table>
+    <tr>
+        <th>Ім'я</th>
+        <th>Вік</th>
+    </tr>
+    <tr>
+        <td>Іван</td>
+        <td>20</td>
+    </tr>
+</table>
+    </code></pre>
+
+<div>
+    <h3>Приклад результату:</h3>
+
+    <table border="1">
+         <tr>
+            <th>Ім'я</th>
+            <th>Вік</th>
+        </tr>
+        <tr>
+            <td>Іван</td>
+            <td>20</td>
+        </tr>
+        <tr>
+            <td>Петро</td>
+            <td>24</td>
+        </tr>
+        <tr>
+            <td>Марія</td>
+            <td>19</td>
+        </tr>
+        <tr>
+            <td>Анастасія</td>
+            <td>27</td>
+        </tr>
+    </table>
+</div></section>
+
+
+ <section id="html5">
+    <h2>5. Форми</h2>
+
+    <p>
+    Тег form використовується для збору даних від користувача.
+    label підписує поле вводу,
+    input створює поле для введення,
+    а button — кнопку надсилання.
+    </p>
+
+
+    <div>
+        <h3>Приклад результату:</h3>
+
+        <form>
+            <label>Ім'я:</label>
+            <input type="text"><br><br>
+
+            <label>Email:</label>
+            <input type="email"><br><br>
+
+            <button>Надіслати</button>
+        </form>
+    </div>
+</section>
+
+<section id="css6" class="section">
+    <h2>6. CSS Box Model</h2>
+
+    <p>
+    Box Model описує структуру блочного елемента.
+    Він складається з content (вміст), padding (внутрішній відступ),
+    border (рамка) та margin (зовнішній відступ).
+    </p>
+
+    <div class="demo box-example">
+        Це демонстраційний блок
+    </div></section>
+
+<section id="css7" class="section">
+    <h2>7. Typography</h2>
+
+    <p>
+    CSS дозволяє змінювати вигляд тексту:
+    font-size — розмір шрифту,
+    font-weight — товщина,
+    line-height — висота рядка.
+    </p>
+
+    <div class="demo typography-example">
+        Це приклад тексту для демонстрації властивостей шрифту.
+        Текст має змінений розмір, товщину та міжрядковий інтервал.
+    </div></section>
+
+<section id="css8" class="section">
+    <h2>8. Colors & Background</h2>
+
+    <p>
+    Властивість color змінює колір тексту,
+    background-color — фон елемента,
+    background-image може створювати градієнт.
+    </p>
+
+    <div class="demo color-example">
+        Кольоровий демонстраційний блок
+    </div></section>
+
+<section id="css9" class="section">
+    <h2>9. Layout (Flexbox)</h2>
+
+    <p>
+    Flexbox використовується для гнучкого розташування елементів.
+    display: flex дозволяє вирівнювати блоки по горизонталі або вертикалі.
+    </p>
+
+    <div class="demo flex-container">
+        <div class="flex-item">1</div>
+        <div class="flex-item">2</div>
+        <div class="flex-item">3</div>
+    </div></section>
+
+<section id="css10" class="section">
+    <h2>10. Псевдокласи :hover та :focus</h2>
+
+    <p>
+    Псевдоклас :hover застосовується,
+    коли курсор знаходиться над елементом.
+    :focus спрацьовує при фокусі на полі вводу.
+    </p>
+
+    <button class="hover-button">Наведи на мене</button>
+    <br><br>
+    <input type="text" class="focus-input" placeholder="Клікни на мене"></section>
+
+<section id="js11" class="section">
+<h2>11. Додавання тексту</h2>
+<button id="addText">Додати текст</button>
+<div id="content"></div>
+</section>
+
+<section id="js12" class="section">
+<h2>12. Перемкнути тему</h2>
+<button id="toggleTheme">Перемкнути тему</button>
+</section>
+
+<script src="script.js"></script>
+    </nav>  
+    </header>
+</body>
+</html>
